@@ -1,0 +1,53 @@
+{
+  "group_id": "GRP-05",
+  "consolidated_at_utc": "2026-12-14T12:15:39Z",
+  "dataset_id": "DS-GRP-05",
+  "dataset_checksum": "2c6d3fcd8fee34a6f8915635371fc808d2c17b9b9091da63ade2b4c4b9b7fa3e",
+  "experiment_matrix_checksum": "cf06ec774f41582a7cc9f186455bd1dd7b91741fc2bcf469f2a59f803a0f0f69",
+  "validation_runs_count": 25,
+  "fullstack_runs_count": 5,
+  "total_runs_count": 30,
+  "modes_strictly_separated_in_statistics": true,
+  "operators": [
+    {
+      "member_id": "M1",
+      "machine_ids": [
+        "HOST-1cc3bea96a"
+      ],
+      "validation_runs": 7,
+      "fullstack_runs": 2
+    },
+    {
+      "member_id": "M2",
+      "machine_ids": [
+        "HOST-8a208999b8"
+      ],
+      "validation_runs": 6,
+      "fullstack_runs": 1
+    },
+    {
+      "member_id": "M3",
+      "machine_ids": [
+        "HOST-f936c64eb2"
+      ],
+      "validation_runs": 6,
+      "fullstack_runs": 1
+    },
+    {
+      "member_id": "M4",
+      "machine_ids": [
+        "HOST-7221ae4b7a"
+      ],
+      "validation_runs": 6,
+      "fullstack_runs": 1
+    }
+  ],
+  "validation_output_dir": "C:\\Users\\yuhanidz\\DPW-Pertemuan-14\\experiments\\results\\GRP-05",
+  "fullstack_output_dir": "C:\\Users\\yuhanidz\\DPW-Pertemuan-14\\experiments\\results_fullstack\\GRP-05",
+  "artifact_checksums": {
+    "validation_experiment_results_json": "d2788f9139574f38b9108a719adef450c20c867deda77ce4e465412b6a3a0da6",
+    "validation_experiment_summary_csv": "57c3629a3cca0770dc7d259d109d90a0025ac17cb6f248fb058adedaffba5a7b",
+    "fullstack_experiment_results_json": "427c8bd5501c19bafc67dfc6efbd6be6c96b5e344b15aaece83f2b68d65fb64b",
+    "fullstack_run_summary_csv": "7074246739536ca87f5b873d0a29e51a1211296e3294b202463ddc460540f714"
+  }
+}
